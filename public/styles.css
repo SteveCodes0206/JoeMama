@@ -28,3 +28,27 @@ body {
   display: flex;
   gap: 32px;
 }
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 50px;
+}
+.image-gallery figure {
+  margin: 10px;
+  text-align: center; 
+  padding-top: 50px;
+}
+.image-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.image-gallery figcaption {
+  margin-top: 30px;
+  font-family: sans-serif;
+}
+.mbody { 
+  margin-top: 80px;
+  color: grey;
+}
