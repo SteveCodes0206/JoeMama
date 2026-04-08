@@ -23,6 +23,7 @@ body {
   padding: 0 40px;
   background: rgba(10,15,30,0.85);
   border-bottom: 1px solid var(--border);
+  background-color:grey;
 }
 .nav-links {
   display: flex;
@@ -99,4 +100,30 @@ body {
   letter-spacing: 3px;
   font-size: 9px;
   fill: grey;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border: 3px solid green; 
+}
+footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-gallery-gallery figure{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.image-gallery figure:hover {
+  transform: translateY(-5px);
 }
