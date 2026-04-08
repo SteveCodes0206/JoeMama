@@ -114,3 +114,16 @@ footer{
   justify-content: center;
   align-items: center;
 }
+.image-gallery-gallery figure{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.image-gallery figure:hover {
+  transform: translateY(-5px);
+}
