@@ -3,13 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Payment</title>
+
+    <title>Artic Adventures</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+    
     <nav>
-        <a href = "preference.html">preference page</a>
+        <a href = "Preference.html">preference page</a>
     </nav>
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+    <br>
    <h1>Payment</h1>
 
    <form>
@@ -22,8 +28,8 @@
     </fieldset>
     <fieldset>
         <legend>Card Information 💳</legend>
-        <img src = "visaLogo.png" alt = "Visa Logo" width = "30px" height = "30px">
-        <img src = "masterCard.png" alt = "MasterCard Logo" width = "30px" height = "20px"> <br>
+        <img src = "images/visaLogo.png" alt = "Visa Logo" width = "30px" height = "30px">
+        <img src = "images/masterCard.png" alt = "MasterCard Logo" width = "30px" height = "20px"> <br>
 
         <label for = "nameOnCard">Name on Card:</label>
         <input type = "text" id = "nameOnCard" name = "name" required placeholder = "First, Last"><br><br>
@@ -40,7 +46,36 @@
         <input type="submit" value="Order">
     </fieldset>
 
-    <a href = "payPal.html"> <img src = "payPalButton.png" alt = "PayPal Logo" width = "150px" height = "75px"> </a>
+    <a href = "payPal.html"> <img src = "images/payPalButton.png" alt = "PayPal Logo" width = "150px" height = "75px"> </a>
    </form>
+
+       <header class="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">❄</span>
+      <span class="logo-text">Arctic Adventures</span>
+    </div>
+ 
+    <nav class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="About.html">About Us</a>
+      <a href="">Contact</a>
+    </nav>
+    <!---setting/prefrences, shopping cart, light/darkmode-->
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle Theme" aria-label="Toggle light/dark mode">
+        <span class="theme-icon">☀️</span>
+      </button>
+      <button class="icon-btn cart-btn" id="cartBtn" title="Cart">
+        <span class="cart-badge" id="cartBadge"><a href = "Payment.html">0</a><span>
+         🛒
+      </button>
+      <button class="icon-btn user-btn" id="userBtn" title="Account" href="Preference.html">
+        👤
+      </button>
+      <button class="icon-btn" id="settingsBtn" title="Settings">
+      <a href = "Preference.html">  ⚙️  </a>
+      </button>
+    </div>
+  </header>
 </body>
 </html>

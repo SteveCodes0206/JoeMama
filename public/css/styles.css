@@ -127,3 +127,44 @@ footer{
 .image-gallery figure:hover {
   transform: translateY(-5px);
 }
+.add-to-cart{
+  background-color: #2d6a4f;
+  color: white;
+  border: none;
+  font-family: var(--font-body);
+  padding: 10px 20px;
+  width: 100%;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.add-to-cart:hover {
+  background-color: #40916c; 
+  box-shadow: 0 4px 15px rgba(45, 106, 79, 0.3);
+}
+.add-to-cart:active {
+  transform: scale(0.98); 
+}
+figcaption {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  text-align: center;
+  min-height: 40px; 
+}
+.image-gallery figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  
+ 
+  border: 2px solid #333333; 
+  border-radius: 15px;       
+  overflow: hidden;          
+  background: #1a1a1a;       
+  padding: 10px;             
+}
+.image-gallery{
+  margin-top: 4rem;
+}
