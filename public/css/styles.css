@@ -23,6 +23,7 @@ body {
   padding: 0 40px;
   background: rgba(10,15,30,0.85);
   border-bottom: 1px solid var(--border);
+  background-color:grey;
 }
 .nav-links {
   display: flex;
