@@ -7,13 +7,17 @@
     <nav>
         <a href = "preference.html">preference page</a>
     </nav>
+    <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
    <h1>Payment</h1>
 
    <form>
     <fieldset>
-        <legend>Card Information</legend>
+        <legend>Card Information 💳</legend>
+        <img src = "visaLogo.png" alt = "Visa Logo" width = "30px" height = "30px">
+        <img src = "masterCard.png" alt = "MasterCard Logo" width = "30px" height = "20px"> <br>
+
         <label for = "nameOnCard">Name on Card:</label>
         <input type = "text" id = "nameOnCard" name = "name" required placeholder = "First, Last"><br><br>
 
@@ -26,13 +30,10 @@
         <label for="cvv">CVV:</label>
         <input type="text" id="cvv" name="cvv" required placeholder = "CVV"><br><br>
 
-        <input type="submit" value="Submit">
+        <input type="submit" value="Order">
     </fieldset>
-    <fieldset>
-        <legend>Paypal</legend>
-        <label for = "email or phone">Email or Phone Number:</label>
-        <input type = "text" id = "email or phone" name = "email or phone" required placeholder = "Email or Phone Number"><br><br>
-    </fieldset>
+
+    <a href = "payPal.html"> <img src = "payPalButton.png" alt = "PayPal Logo" width = "150px" height = "75px"> </a>
    </form>
 </body>
 </html>
