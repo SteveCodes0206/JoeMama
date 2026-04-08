@@ -52,3 +52,51 @@ body {
   margin-top: 80px;
   color: grey;
 }
+
+.hero-badge {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  z-index: 10;
+}
+
+
+.badge-ring {
+  width: 175px;
+  height: 175px;
+  position: relative;
+  display: flex;
+  align-items: center;    
+  justify-content: center; 
+  animation: spin-slow 22s linear infinite;
+}
+
+.badge-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: lightblue; 
+}
+
+.badge-center {
+  font-size: 2.6rem;
+  color: white;
+  z-index: 2;
+  text-shadow: 0 0 24px lightblue;
+  animation: spin-slow 22s linear infinite reverse;
+}
+
+/* The Animation Loop */
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.badge-text {
+  font-family: sans-serif;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 9px;
+  fill: grey;
+}
