@@ -101,3 +101,16 @@ body {
   font-size: 9px;
   fill: grey;
 }
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border: 3px solid green; 
+}
+footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
