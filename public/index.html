@@ -30,12 +30,8 @@
         </div>
       </div>
       <div class="dropdown">
-        <button class="icon-btn" title="Settings">👤</button>
-        <div class="dropdown-content">
-          <a href="#">Settings</a>
-          <a href="#">Profile</a>
-          <a href="#">Logout</a>
-        </div>
+        <button class="icon-btn" onclick="renderProfileMenu()">👤</button>
+        <div class="dropdown-content" id="profileMenu"></div>
       </div>
       <button class="icon-btn" id="themeToggle" onclick="toggleTheme()">☀️</button>
       
@@ -49,6 +45,20 @@
       </div>
     </div>
   </div>
+  <p>A one stop shop for all of your cold weather needs!</p>
+  <div class="hero-badge">
+      <div class="badge-ring">
+        <svg viewBox="0 0 200 200" class="badge-svg">
+          <defs>
+            <path id="badgePath" d="M 100,100 m -75,0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"/>
+          </defs>
+          <text class="badge-text">
+            <textPath href="#badgePath">EST. 2026 · ARCTIC GRADE · PROVEN GEAR · TESTED AT -40° ·</textPath>
+          </text>
+        </svg>
+        <span class="badge-center">❄</span>
+      </div>
+    </div>
 
   <div class="page-content">
     <h2>Responsive Top Navigation with Centered and Right-Aligned Links</h2>

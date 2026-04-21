@@ -1,3 +1,4 @@
+/* Toggle Light and Dark Mode */
 function toggleTheme() {
   document.body.classList.toggle("dark-mode");
   updateThemeIcons();
@@ -12,5 +13,39 @@ function updateThemeIcons() {
     toggleBtn.textContent = "🌙";
   } else {
     toggleBtn.textContent = "☀️";
+  }
+}
+/* Log in and Out Functions */
+function setLoggedIn() {
+  localStorage.setItem("loggedIn", "true");
+}
+
+function setLoggedOut() {
+  localStorage.setItem("loggedOut", "false");
+}function renderProfileMenu() {
+  const menu = document.getElementById("profileMenu");
+  const loggedIn = localStorage.getItem("loggedIn") === "true";
+
+  if (loggedIn) {
+    menu.innerHTML = `
+      <a href="#">Profile</a>
+      <a href="#">Settings</a>
+      <a href="#" id="logoutBtn">Logout</a>
+    `;
+  } else {
+    menu.innerHTML = `
+      <a href="#">Login</a>
+      <a href="#">Register</a>
+    `;
+  }
+  const logoutBtn = document.getElementById("logoutBtn");
+
+  if (logoutBtn) {
+    logoutBtn.addEventListener("click", function(e) {
+      e.preventDefault();  // 🔥 prevents page refresh
+
+      localStorage.setItem("loggedIn", "false");
+      renderProfileMenu(); // update UI
+    });
   }
 }
