@@ -18,5 +18,8 @@
   "bugs": {
     "url": "https://github.com/CSC317-S26/group-project-SteveCodes0206/issues"
   },
-  "homepage": "https://github.com/CSC317-S26/group-project-SteveCodes0206#readme"
+  "homepage": "https://github.com/CSC317-S26/group-project-SteveCodes0206#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
