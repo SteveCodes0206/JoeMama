@@ -35,7 +35,7 @@ function setLoggedOut() {
   } else {
     menu.innerHTML = `
       <a href="Login.html">Login</a>
-      <a href="#">Register</a>
+      <a href="Register.html">Register</a>
     `;
   }
   const logoutBtn = document.getElementById("logoutBtn");

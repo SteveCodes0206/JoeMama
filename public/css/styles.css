@@ -1,3 +1,6 @@
+a {
+    text-decoration: none;
+}
 /*Nav Bar*/    
 * {
   box-sizing: border-box;
@@ -108,6 +111,7 @@ body {
   color: white;
 }
 
+/* Home Page Badge */
 .hero-badge {
   position: absolute;
   bottom: 2rem;
@@ -136,7 +140,7 @@ body {
 
 .badge-center {
   font-size: 2.6rem;
-  color: white;
+  color: #00FFFF;
   z-index: 2;
   text-shadow: 0 0 24px lightblue;
   animation: spin-slow 22s linear infinite reverse;
@@ -153,60 +157,9 @@ body {
   font-weight: bold;
   letter-spacing: 3px;
   font-size: 9px;
-  fill: grey;
+  fill: #00FFFF;
 }
 /* Image Gallery */
-div.gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-div.gallery-item {
-  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
-  margin: 5px;
-  border: 1px solid #ccc;
-  max-width: 180px;
-  text-align: center;
-  background: #f8f8f8;
-  color: #111;
-  font-family: arial;
-}
-div.gallery-item:hover {
-  border: 1px solid #777;
-}
-
-div.gallery-item img {
-  width: 100%;
-  height: auto;
-}
-
-div.gallery-item div.desc {
-  padding: 15px;
-  text-align: center;
-}
-
-.price {
-  color: #888;
-  font-size: 22px;
-}
-
-.gallery-item button {
-  border: none;
-  outline: 0;
-  padding: 15px;
-  background: #D4AF37;
-  color: black;
-  border: 1px solid #ccc;
-  text-align: center;
-  cursor: pointer;
-  width: 100%;
-  font-size: 18px;
-}
-
-.gallery-item button:hover {
-  opacity: 0.7;
-}
 /* Centering items */
 .center {
   display: flex;
@@ -220,10 +173,39 @@ body.dark-mode {
     background-color: #121212;
     color: white;
 }
+/* Login and Register*/
+input[type=text], select {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
 
-/* Force Light Mode on Specific Item */
-.not-dark {
-    background-color: white !important;
-    color: black !important;
-    border: 1px solid #ccc !important;
+input[type=submit] {
+  width: 100%;
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #45a049;
+}
+
+div.container {
+  border-radius: 5px;
+  width:250px;
+  margin-left:auto;
+  margin-right:auto;
+  margin-top: 100px;
+  margin-bottom:100px;
+  background-color: #f2f2f2;
+  padding: 20px;
 }
