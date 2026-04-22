@@ -34,7 +34,7 @@ function setLoggedOut() {
     `;
   } else {
     menu.innerHTML = `
-      <a href="#">Login</a>
+      <a href="Login.html">Login</a>
       <a href="#">Register</a>
     `;
   }
@@ -42,10 +42,24 @@ function setLoggedOut() {
 
   if (logoutBtn) {
     logoutBtn.addEventListener("click", function(e) {
-      e.preventDefault();  // 🔥 prevents page refresh
+      e.preventDefault();  
 
       localStorage.setItem("loggedIn", "false");
       renderProfileMenu(); // update UI
     });
+  }
+}
+function handleLogin(e) {
+  e.preventDefault();
+
+  const user = document.getElementById("username").value;
+  const pass = document.getElementById("password").value;
+
+  // TEMP (frontend only)
+  if (user && pass) {
+    localStorage.setItem("loggedIn", "true");
+
+    // go back to homepage
+    window.location.href = "index.html";
   }
 }

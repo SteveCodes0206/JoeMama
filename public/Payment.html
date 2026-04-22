@@ -9,13 +9,35 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
     
-    <nav>
-        <a href = "Preference.html">preference page</a>
-    </nav>
-    <link rel="stylesheet" href="styles.css" />
+
 </head>
-<body>
-    <br>
+  <div class="topnav"> <!--Top Navigation-->
+    <div class="topnav-left"><!--Left of Top Navigation-->
+      <a href = "index.html">Joe Mama</a>
+      <a href = "shop.html">Explore Our Products!</a>
+    </div>
+
+    <div class="topnav-center"><!--Center of Top Navigation-->
+      <a href="#home">Home</a>
+    </div>
+
+    <div class="topnav-right"><!--Right of Top Navigation-->
+      <button class="icon-btn cart-btn" id="cartBtn" title="Cart">
+      <a href="Payment.html">0</a>
+        🛒
+      </button>
+      <div class="dropdown">
+        <button class="icon-btn" onclick="renderProfileMenu()">👤</button>
+        <div class="dropdown-content" id="profileMenu"></div>
+      </div>
+      <button class="icon-btn" id="themeToggle" onclick="toggleTheme()">☀️</button>
+      
+      <button class="icon-btn" title="Settings">
+        <a href = "Preference.html">⚙️</a>
+      </button>
+    </div>
+  </div>
+  <br>
    <h1>Payment</h1>
 
    <form>

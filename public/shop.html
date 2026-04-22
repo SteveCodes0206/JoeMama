@@ -9,101 +9,130 @@
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,300;0,400;0,700;1,300&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
 </head>
 <body>
-    <header class="navbar">
-    <div class="nav-logo">
-      <span class="logo-icon">❄</span>
-      <span class="logo-text">Arctic Adventures</span>
+  <div class="topnav"> <!--Top Navigation-->
+    <div class="topnav-left"><!--Left of Top Navigation-->
+      <a href = "index.html">Joe Mama</a>
+      <a href = "shop.html">Explore Our Products!</a>
     </div>
- 
-    <nav class="nav-links">
-      <a href ="index.html">Home</a>
-      <!---<a href="shop.html">Shop</a>  commented out unnecessary-->
-      <a href="About.html">About Us</a>
-      <a href="">Contact</a>
-    </nav>
-    <!---setting/prefrences, shopping cart, light/darkmode-->
-    <div class="nav-actions">
-      <button class="icon-btn" id="themeToggle" title="Toggle Theme" aria-label="Toggle light/dark mode">
-        <span class="theme-icon">☀️</span>
-      </button>
-      <button class="icon-btn cart-btn" id="cartBtn" title="Cart">
-        <span class="cart-badge" id="cartBadge"><a href="Payment.html">0</a></span>
-         🛒
-      </button>
-      <button class="icon-btn user-btn" id="userBtn" title="Account">
-       👤
-      </button>
-      <button class="icon-btn" id="settingsBtn" title="Settings">
-       <a href = "Preference.html">  ⚙️  </a>
+
+    <div class="topnav-center"><!--Center of Top Navigation-->
+      <a href="#home">Home</a>
+    </div>
+
+    <div class="topnav-right"><!--Right of Top Navigation-->
+      <div class="dropdown">
+        <button class="icon-btn" onclick="renderProfileMenu()">👤</button>
+        <div class="dropdown-content" id="profileMenu"></div>
+      </div>
+      <button class="icon-btn" id="themeToggle" onclick="toggleTheme()">☀️</button>
+      
+      <button class="icon-btn" title="Settings">
+        <a href = "Preference.html">⚙️</a>
       </button>
     </div>
-  </header>
+  </div>
   <!---Products-->
-  <div class="image-gallery">
-  <figure>
-    <img src="images/24e80a9e-1351-49a6-b19a-b736d2cd6fa6.2443d40bcf81b88b1ff006cefb1124c6.jpeg.webp" alt="Ski Pants">
-    <figcaption>JUUYY Men's Outdoor Snow Ski Pants Waterproof</figcaption>
-    <button class="add-to-cart">Add to Cart</button>
-  </figure>
-
-   <figure>
-    <img src="images/913019W019_AR.jpg" alt="Snow Boots">
-    <figcaption>Women's Katsura Waterproof Insulated Snow Boot</figcaption>
-    <button class="add-to-cart">Add to Cart</button>
-  </figure>
-
-  <figure>
-    <img src="images/71J-px9hHoL._AC_SY695_.jpg" alt="Snow Boots">
-    <figcaption>HOBIBEAR Men's Snow Boots Insulated Waterproof Warm Fur Lined Hiking Winter Snow Boots</figcaption>
-    <button class="add-to-cart">Add to Cart</button>
-  </figure>
-
-  <figure>
-    <img src="images/freesoldier-boots-men-s-snow-boots-with-removable-lining-black-7-standard-30690386247762.jpg" alt="Snow Boots">
-    <figcaption>Orca Men's Waterproof Lightweight Snow Boots</figcaption>
-    <button class="add-to-cart">Add to Cart</button>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
-  
-  <figure>
-    <img src="your-image-url.jpg" alt="Description of image">
-    <figcaption>Your Text Here</figcaption>
-  </figure>
+<h2>Image Gallery</h2>
+<div class="gallery">
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>  
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>
+  <div class="gallery-item">
+    <img src="images/Products/HOBIBEARSnowBoots.jpg" alt="Denim Jeans" style="width:100%">
+    <h1>Tailored Jeans</h1>
+    <p class="price">$19.99</p>
+    <p>Some text about the jeans. Super slim and comfy lorem ipsum lorem jeansum. Lorem jeamsun denim lorem jeansum.</p>
+    <p><button>Add to Cart</button></p>
+  </div>  
 </div>
-
+  <script src="Script.js"></script>
 </body>
 </html>
